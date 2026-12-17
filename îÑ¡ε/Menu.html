@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню</title>
+    <link rel="stylesheet" href="menu.css">
+    <style>
+    </style>
+</head>
+<body>
+    <nav class="menu">
+        <ul class="menu-list">
+            <li class="menu-item">
+                <span class="menu-icon">🏠</span>
+                <span class="menu-text">Главная</span>
+            </li>
+            <li class="menu-item">
+                <span class="menu-icon">📊</span>
+                <span class="menu-text">Аналитика</span>
+            </li>
+            <li class="menu-item">
+                <span class="menu-icon">👥</span>
+                <span class="menu-text">Клиенты</span>
+            </li>
+            <li class="menu-item">
+                <span class="menu-icon">📦</span>
+                <span class="menu-text">Продукты</span>
+            </li>
+            <li class="menu-item">
+                <span class="menu-icon">💰</span>
+                <span class="menu-text">Финансы</span>
+            </li>
+            <li class="menu-item">
+                <span class="menu-icon">⚙️</span>
+                <span class="menu-text">Настройки</span>
+            </li>
+            <li class="menu-item">
+                <span class="menu-icon">📞</span>
+                <span class="menu-text">Контакты</span>
+            </li>
+        </ul>
+    </nav>
+    <div class="content">
+        <div class="section">
+            <h2>Демонстрация фиксированного меню</h2>
+            <p>Это меню обладает следующими функциями:</p>
+            <p>• Остается на месте при прокрутке страницы</p>
+            <p>• Плавно раскрывается при наведении курсора</p>
+            <p>• Плавно закрывается при убирании курсора</p>
+            <p>• Пункты меню подсвечиваются при наведении</p>
+        </div>
+
+        <div class="section">
+            <h2>Инструкция по использованию</h2>
+            <p>1. Прокрутите страницу вниз - меню останется фиксированным</p>
+            <p>2. Наведите курсор на левую часть экрана - меню раскроется</p>
+            <p>3. Наведите курсор на пункты меню - они подсветятся</p>
+            <p>4. Уберите курсор - меню закроется</p>
+        </div>
+
+        <div class="section">
+            <h2>Техническая информация</h2>
+            <p>Анимация реализована с помощью CSS свойства transition:</p>
+            <p>• transition: width 1s ease - для плавного изменения ширины</p>
+            <p>• transition: background-color 0.3s ease - для подсветки пунктов</p>
+            <p>• transition: opacity 0.5s ease 0.2s - для появления текста</p>
+        </div>
+    </div>
+</body>
+</html>

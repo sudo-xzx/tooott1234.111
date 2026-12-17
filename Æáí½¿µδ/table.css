@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    padding: 20px;
+    min-height: 200vh;
+}
+
+.table-container {
+    background-color: #d3d3d3;
+    padding: 20px;
+    border-radius: 8px;
+    overflow: auto;
+    height: calc(100vh - 40px);
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0 auto;
+    min-width: 1200px;
+}
+
+table, th, td {
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 50px 100px;
+}
+
+th {
+    background-color: rgb(157, 221, 247);
+}
+
+tbody td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+tr:nth-child(even) {
+    background-color: rgb(223, 222, 222);
+}
+
+tr:nth-child(odd) {
+    background-color: rgb(250, 249, 249);
+}
+
+.table-container::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 6px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 6px;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
